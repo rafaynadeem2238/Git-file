@@ -1,0 +1,12 @@
+name: kiya haal hai
+
+on: [push]
+
+jobs:
+  print-message:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Print Hello World
+        run: echo "kiya haal hai"
